@@ -7,6 +7,7 @@
 * <a href="https://github.com/FreshCodeNovice/EatSmart-FE/wiki/팀 규칙">팀 규칙</a>
 * <a href="https://github.com/FreshCodeNovice/EatSmart-FE/wiki/탬플릿">탬플릿</a>
 * <a href="https://github.com/FreshCodeNovice/EatSmart-FE/wiki/컨벤션">컨벤션</a>
+* <a href="https://github.com/FreshCodeNovice/EatSmart-FE/wiki/프론트엔드 코드 권장사항">프론트엔드 코드 권장사항</a>
 
 ## 기록
 * <a href="https://github.com/FreshCodeNovice/EatSmart-FE/wiki/아이디어1">아이디어회의 1주차</a>
