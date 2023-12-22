@@ -12,6 +12,6 @@
 * <a href="https://github.com/FreshCodeNovice/EatSmart-FE/wiki/아이디어1">아이디어회의 1주차</a>
 * <a href="https://github.com/FreshCodeNovice/EatSmart-FE/wiki/기획1">기획 회의 1주차</a>
 * <a href="https://github.com/FreshCodeNovice/EatSmart-FE/wiki/기획2">회의록 1주차</a>
-* <a href="https://github.com/FreshCodeNovice/EatSmart-FE/wiki/스프린트">스프린트 회의 3주차</a>
+* <a href="https://github.com/FreshCodeNovice/EatSmart-FE/wiki/스프린트1">스프린트 회의 3주차</a>
 * <a href="https://github.com/FreshCodeNovice/EatSmart-FE/wiki/회고1">회고 1주차</a>
 * <a href="https://github.com/FreshCodeNovice/EatSmart-FE/wiki/회고2">회고 2주차</a>
